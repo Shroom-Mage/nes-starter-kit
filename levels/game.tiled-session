@@ -1,21 +1,22 @@
 {
     "activeFile": "overworld.tmx",
     "expandedProjectPaths": [
+        "."
     ],
     "fileStates": {
         "overworld.tmx": {
-            "scale": 2,
+            "scale": 3,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 71.5,
-                "y": 174.75
+                "x": 315.8333333333333,
+                "y": 152.16666666666663
             }
         },
         "overworld.tmx#Overworld Tiles": {
-            "scaleInDock": 1
+            "scaleInDock": 3
         },
         "overworld.tmx#Sprites": {
-            "scaleInDock": 1
+            "scaleInDock": 3
         }
     },
     "openFiles": [
