@@ -85,59 +85,59 @@ matter if they interest you.
 
 ### Part 1: Getting started
 
-1. [Setting up your tools](./guide/section_1/setting_up_your_tools.md)
-2. [Building your game](./guide/section_1/building_your_game.md)
-3. [Playing your game](./guide/section_1/playing_your_game.md)
-4. [Making Your first change](./guide/section_1/your_first_change.md)
-5. [Things to know about the NES and C](./guide/section_1/nes_miscellany.md)
-6. [FAQ](./guide/section_1/faq.md)
+1. [Setting up your tools](./guide/section_1/1_setting_up_your_tools.md)
+2. [Building your game](./guide/section_1/2_building_your_game.md)
+3. [Playing your game](./guide/section_1/3_playing_your_game.md)
+4. [Making Your first change](./guide/section_1/4_your_first_change.md)
+5. [Things to know about the NES and C](./guide/section_1/5_nes_miscellany.md)
+6. [FAQ](./guide/section_1/6_faq.md)
 
 ### Part 2: Making it your Own
 
-10. [Changing the world](./guide/section_2/changing_the_world.md)
-11. [Adding new map tiles](./guide/section_2/adding_new_map_tiles.md)
-12. [Changing sprite art](./guide/section_2/changing_sprite_art.md)
-13. [Changing the HUD (top bar)](./guide/section_2/changing_the_hud.md)
-14. [Adding collectible sprites](./guide/section_2/collectible_sprites.md)
-15. [Adding new enemies](./guide/section_2/adding_enemies.md)
-16. [Adding new talking NPCs](./guide/section_2/adding_npc_text.md)
-16. [Adding/changing music](./guide/section_2/changing_music.md)
-17. [Adding/changing sound effects](./guide/section_2/changing_sfx.md)
-18. [Changing movement](./guide/section_2/changing_movement.md)
+10. [Changing the world](./guide/section_2/10_changing_the_world.md)
+11. [Adding new map tiles](./guide/section_2/11_adding_new_map_tiles.md)
+12. [Changing sprite art](./guide/section_2/12_changing_sprite_art.md)
+13. [Changing the HUD (top bar)](./guide/section_2/13_changing_the_hud.md)
+14. [Adding collectible sprites](./guide/section_2/14_collectible_sprites.md)
+15. [Adding new enemies](./guide/section_2/15_adding_enemies.md)
+16. [Adding new talking NPCs](./guide/section_2/16_adding_npc_text.md)
+17. [Adding/changing music](./guide/section_2/17_changing_music.md)
+18. [Adding/changing sound effects](./guide/section_2/18_changing_sfx.md)
+19. [Changing movement](./guide/section_2/19_changing_movement.md)
 
 ### Part 3: Adding new features
 
-20. [Putting your code in the right place: a brief introduction to prg banking](./guide/section_3/putting_your_code_in_the_right_place.md)
-21. [Giving your main character a sword](./guide/section_3/giving_the_player_a_sword.md)
-22. [Adding more features to the pause menu](./guide/section_3/adding_to_pause_menu.md)
-23. [Adding a second map](./guide/section_3/adding_a_second_map.md)
-24. [Saving the Game](./guide/section_3/saving_the_game.md)
-25. [Adding objects that attract or repel the player](./guide/section_3/attract_repel.md)
-26. [Adding an enemy that mimics player behavior](./guide/section_3/mimic.md)
-27. [Adding a new sprite size](./guide/section_3/adding_new_sprite_sizes.md)
+20. [Putting your code in the right place: a brief introduction to prg banking](./guide/section_3/20_putting_your_code_in_the_right_place.md)
+21. [Giving your main character a sword](./guide/section_3/21_giving_the_player_a_sword.md)
+22. [Adding more features to the pause menu](./guide/section_3/22_adding_to_pause_menu.md)
+23. [Adding a second map](./guide/section_3/23_adding_a_second_map.md)
+24. [Saving the Game](./guide/section_3/24_saving_the_game.md)
+25. [Adding objects that attract or repel the player](./guide/section_3/25_attract_repel.md)
+26. [Adding an enemy that mimics player behavior](./guide/section_3/26_mimic.md)
+27. [Adding a new sprite size](./guide/section_3/27_adding_new_sprite_sizes.md)
 
 ### Part 4: Polish and more
 
-30. [Ways to improve performance](./guide/section_4/performance.md)
-31. [Making a full title screen](./guide/section_4/title_screen.md)
-32. [Animating tiles](./guide/section_4/animated_tiles.md)
-33. [Playing your game on a real NES](./guide/section_4/real_nes.md)
-34. [Debugging with Mesen](./guide/section_4/debugger.md)
+30. [Ways to improve performance](./guide/section_4/30_performance.md)
+31. [Making a full title screen](./guide/section_4/31_title_screen.md)
+32. [Animating tiles](./guide/section_4/32_animated_tiles.md)
+33. [Playing your game on a real NES](./guide/section_4/33_real_nes.md)
+34. [Debugging with Mesen](./guide/section_4/34_debugger.md)
 
 ### Part 5: Advanced Topics
 
 _Things in this section are somewhat complicated, and go into how the engine works. You shouldn't
 need these things for most games, but if you do, this is a place to learn!_
 
-40. [Understanding and tweaking the build tools](./guide/section_5/build_tools.md)
-41. [Dealing with limited ROM space](./guide/section_5/limited_space.md)
-42. [Resizing your rom](./guide/section_5/rom_size.md)
-43. [ROM Data Map](./guide/section_5/rom_map.md)
-44. [Expanding available graphics using CHR banking](./guide/section_5/chr_banking.md)
-45. [Getting finer control over graphics with chr ram](./guide/section_5/chr_ram.md)
-46. [Writing Functions in Assembly](./guide/section_5/writing_assembly_functions.md)
-47. [Automatic builds with GH Actions](./guide/section_5/automatic_builds.md)
-48. [Switching to unrom 512 for advanced features](./guide/section_5/unrom_512.md)
+40. [Understanding and tweaking the build tools](./guide/section_5/40_build_tools.md)
+41. [Dealing with limited ROM space](./guide/section_5/41_limited_space.md)
+42. [Resizing your rom](./guide/section_5/42_rom_size.md)
+43. [ROM Data Map](./guide/section_5/43_rom_map.md)
+44. [Expanding available graphics using CHR banking](./guide/section_5/44_chr_banking.md)
+45. [Getting finer control over graphics with chr ram](./guide/section_5/45_chr_ram.md)
+46. [Writing Functions in Assembly](./guide/section_5/46_writing_assembly_functions.md)
+47. [Automatic builds with GH Actions](./guide/section_5/47_automatic_builds.md)
+48. [Switching to unrom 512 for advanced features](./guide/section_5/48_unrom_512.md)
 
 <!-- TOC END -->
 
